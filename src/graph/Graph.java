@@ -279,8 +279,8 @@ public class Graph {
         // Redraw the whole pair until the endpoints differ (rejection sampling keeps
         // the accepted path uniform over the valid pairs, matching the edge weight
         // which already excludes these degenerate pairs). Any positive-weight edge has
-        // at least one valid pair, so this terminates; the expected number of retries
-        // is (#triangles through the edge) / ((d2-1)(d3-1)), i.e. ~0 in practice.
+        // at least one valid pair, so this terminates; the expected number of retries is
+        // (#triangles through the edge) / w_e, i.e. c/((d2-1)(d3-1) - c), ~0 in practice.
         int node_id1;
         int node_id4;
         while (true) {
