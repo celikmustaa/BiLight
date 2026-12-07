@@ -47,6 +47,10 @@ oracle** is checked against **networkx**. Neither link is self-referential.
 - `bipartite_small`, `bipartite_mid` — random bipartite graphs.
 - `general_small`, `general_mid`, `general_dense` — random **non-bipartite**
   (triangle-containing) graphs, which exercise the general-host code paths.
+- `real_southern_women` — a small real bipartite graph: the Southern Women
+  network (18 women, 14 social events, 89 attendance edges) recorded by
+  A. Davis, B. B. Gardner and M. R. Gardner, *Deep South: A Social
+  Anthropological Study of Caste and Class* (University of Chicago Press, 1941).
 
 Brute force is only tractable because these graphs are tiny; that is exactly
 what is needed, since the formulas are graph-size-independent, so being exact on
